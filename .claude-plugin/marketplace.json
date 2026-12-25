@@ -1,0 +1,5 @@
+{
+  "name": "token-stats",
+  "owner": { "name": "ImSyrexx" },
+  "plugins": [{ "name": "token-stats", "source": "./" }]
+}

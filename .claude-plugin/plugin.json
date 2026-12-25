@@ -1,0 +1,6 @@
+{
+  "name": "token-stats",
+  "version": "0.1.0",
+  "description": "Token usage stats pane: heatmap, totals for day/week/month/half-year/year, and per-model breakdown",
+  "types": "./types/index.d.ts"
+}
